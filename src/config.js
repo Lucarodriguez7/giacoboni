@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════
-//  CONFIG.JS  —  CLIENTE: ZUBIAURRE PROPIEDADES
+//  CONFIG.JS  —  CLIENTE: GIACOBONI NEGOCIOS INMOBILIARIOS
 //  Cambiá estos valores y el sitio entero se adapta.
 //  No hay que tocar ningún componente ni página.
 // ═══════════════════════════════════════════════════════════════
@@ -8,30 +8,30 @@ const config = {
 
   // ─── MARCA ────────────────────────────────────────────────────
   brand: {
-    name:           "Zubiaurre Propiedades",
-    slogan:         "Tu lugar en Tandil, con quienes conocen cada rincón.",
-    logoText:       "ZUBIAURRE",
-    logoImage:      "https://imgur.com/u4RdvCH.jpg",
-    logoImageDark:  "https://imgur.com/u4RdvCH.jpg",
-    tagline:        "Inmobiliaria en Tandil",
-    foundedYear:    "2010",
+    name:           "Giacoboni Negocios Inmobiliarios",
+    slogan:         "Negocios inmobiliarios con respaldo jurídico en Entre Ríos.",
+    logoText:       "GIACOBONI",
+    logoImage:      null,
+    logoImageDark:  null,
+    tagline:        "Negocios Inmobiliarios · Estudio Jurídico",
+    foundedYear:    "2012",
   },
 
   // ─── COLORES ──────────────────────────────────────────────────
   colors: {
-    primary:       "#5C3040",   // Bordo/vino oscuro del logo
-    accent:        "#C8896A",   // Rosa cobre / rosegold del ícono
-    accentDark:    "#A86B50",   // Versión oscura del acento
-    background:    "#F7F3F1",   // Fondo cálido con toque rosado
+    primary:       "#2B35AF",   // Azul royal del logo
+    accent:        "#F5931E",   // Naranja del ícono de casa
+    accentDark:    "#D4770E",   // Naranja oscuro
+    background:    "#F4F6FF",   // Fondo muy suave azulado
     surface:       "#FFFFFF",
-    surfaceAlt:    "#F0E9E5",
-    text:          "#2E1A22",   // Casi negro con tono bordo
-    textMuted:     "#7A5E66",
+    surfaceAlt:    "#EBEEff",
+    text:          "#0F1340",   // Azul muy oscuro casi negro
+    textMuted:     "#5A6080",
     textLight:     "#FFFFFF",
-    border:        "#E2D5CF",
-    borderDark:    "#C9B0A8",
-    overlay:       "rgba(92,48,64,0.65)",
-    heroOverlay:   "rgba(92,48,64,0.52)",
+    border:        "#D0D5EE",
+    borderDark:    "#A8B0D8",
+    overlay:       "rgba(43,53,175,0.65)",
+    heroOverlay:   "rgba(43,53,175,0.52)",
   },
 
   // ─── TIPOGRAFÍA ───────────────────────────────────────────────
@@ -45,14 +45,14 @@ const config = {
 
   // ─── HERO ─────────────────────────────────────────────────────
   hero: {
-    headline:    "Encontrá tu lugar\nen el corazón de Tandil.",
-    subheadline: "Propiedades en la ciudad y las sierras. Más de 10 años ayudando a familias tandilenses a encontrar su hogar ideal.",
-    image:       "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=85",
-    imageAlt:    "Sierras de Tandil",
+    headline:    "Tu propiedad en Entre Ríos,\ncon respaldo jurídico.",
+    subheadline: "Compra, venta y alquiler de propiedades en Chajarí y la región. Respaldo de estudio jurídico propio en cada operación.",
+    image:       "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1920&q=85",
+    imageAlt:    "Propiedad en Entre Ríos",
     stats: [
-      { value: "600+",  label: "Propiedades vendidas" },
-      { value: "14",    label: "Años de experiencia" },
-      { value: "97%",   label: "Clientes satisfechos" },
+      { value: "500+",  label: "Propiedades vendidas" },
+      { value: "12",    label: "Años de experiencia" },
+      { value: "98%",   label: "Clientes satisfechos" },
     ],
   },
 
@@ -71,7 +71,7 @@ const config = {
   // ─── PROPIEDADES ──────────────────────────────────────────────
   properties: {
     featuredTitle:    "Propiedades destacadas",
-    featuredSubtitle: "Una selección especial en Tandil y las sierras.",
+    featuredSubtitle: "Una selección especial en Chajarí y la región de Entre Ríos.",
     listTitle:        "Todas las propiedades",
     listSubtitle:     "Explorá nuestro portfolio completo.",
     showMap:          false,
@@ -83,12 +83,12 @@ const config = {
   tasacion: {
     title:    "Tasamos tu propiedad",
     subtitle: "Sin costo, sin compromiso.",
-    headline: "Conocé el valor real\nde tu propiedad en Tandil.",
-    body:     "Nuestro equipo analiza tu propiedad con datos reales del mercado tandilense y más de 14 años de operaciones en la zona.",
+    headline: "Conocé el valor real\nde tu propiedad en Entre Ríos.",
+    body:     "Nuestro equipo analiza tu propiedad con datos reales del mercado entrerriano. Con el respaldo adicional de nuestro estudio jurídico para una tasación completa y segura.",
     image:    "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900&q=80",
     benefits: [
       { icon: "clock",   text: "Respuesta en 24 horas" },
-      { icon: "shield",  text: "Tasadores matriculados" },
+      { icon: "shield",  text: "Respaldo jurídico propio" },
       { icon: "chart",   text: "Datos del mercado local" },
       { icon: "check",   text: "Sin costo ni compromiso" },
     ],
@@ -99,37 +99,37 @@ const config = {
   proceso: {
     title:    "Proceso de venta",
     subtitle: "Así trabajamos con vos.",
-    headline: "Tu venta, paso a paso,\nsin sorpresas.",
-    body:     "Acompañamos cada etapa con transparencia y dedicación. Desde la tasación hasta la escritura, siempre a tu lado.",
+    headline: "Tu venta, paso a paso,\ncon seguridad jurídica.",
+    body:     "La gran diferencia de Giacoboni es que cada operación cuenta con el respaldo de nuestro estudio jurídico. Sin terceros, sin demoras, sin sorpresas.",
     steps: [
       {
         number: "01",
         title:  "Tasación gratuita",
-        body:   "Analizamos tu propiedad con datos reales del mercado local para definir el precio óptimo.",
+        body:   "Analizamos tu propiedad con datos reales del mercado local para definir el precio óptimo de venta.",
         icon:   "search",
       },
       {
         number: "02",
         title:  "Publicación premium",
-        body:   "Fotografía profesional y publicación en todos los portales inmobiliarios más importantes.",
+        body:   "Fotografía profesional y publicación en los principales portales inmobiliarios de la región.",
         icon:   "camera",
       },
       {
         number: "03",
         title:  "Calificación de interesados",
-        body:   "Filtramos a cada interesado para que solo recibas visitas de compradores serios.",
+        body:   "Filtramos y calificamos a cada interesado para que solo recibas visitas de compradores serios.",
         icon:   "users",
       },
       {
         number: "04",
         title:  "Negociación estratégica",
-        body:   "Negociamos en tu nombre con criterio y experiencia para lograr las mejores condiciones.",
+        body:   "Negociamos en tu nombre con experiencia y criterio para obtener las mejores condiciones posibles.",
         icon:   "handshake",
       },
       {
         number: "05",
-        title:  "Documentación y cierre",
-        body:   "Gestionamos toda la documentación legal y te acompañamos hasta la escritura.",
+        title:  "Gestión jurídica completa",
+        body:   "Nuestro estudio jurídico propio gestiona toda la documentación legal. Sin intermediarios ni demoras.",
         icon:   "document",
       },
       {
@@ -145,31 +145,31 @@ const config = {
   about: {
     title:    "Sobre nosotros",
     subtitle: "Quiénes somos.",
-    headline: "14 años haciendo\ndel mercado inmobiliario\nalgo simple en Tandil.",
-    body:     "Zubiaurre Propiedades nació con una convicción: comprar o vender una propiedad en Tandil debe ser un proceso claro, humano y sin sorpresas. Hoy somos referentes en la ciudad, con más de 600 operaciones concretadas y cientos de familias que confiaron en nosotros.",
+    headline: "12 años de operaciones\ninmobiliarias con respaldo\njurídico en Entre Ríos.",
+    body:     "Giacoboni Negocios Inmobiliarios nació con una propuesta única en la región: combinar la gestión inmobiliaria con un estudio jurídico propio. Esto nos permite ofrecer un servicio completo, ágil y seguro en cada compra, venta o alquiler en Chajarí y toda la provincia.",
     image:    "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=80",
     values: [
-      { title: "Transparencia",  body: "Información honesta y comunicación clara en cada paso del proceso." },
-      { title: "Conocimiento local", body: "14 años operando en Tandil nos dan una perspectiva única del mercado." },
-      { title: "Dedicación",     body: "Cada cliente recibe atención personalizada de principio a fin." },
+      { title: "Seguridad jurídica", body: "Estudio jurídico propio en cada operación. Sin terceros, sin demoras." },
+      { title: "Conocimiento local",  body: "12 años operando en Entre Ríos nos dan un conocimiento único del mercado regional." },
+      { title: "Compromiso",          body: "Acompañamos a cada cliente de principio a fin con dedicación y transparencia." },
     ],
     team: [
       {
-        name:  "Laura Zubiaurre",
-        role:  "Directora Comercial",
-        image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
-        linkedin: null,
-      },
-      {
-        name:  "Sebastián Mora",
-        role:  "Tasador Matriculado",
+        name:  "Daniel Giacoboni",
+        role:  "Director & Asesor Jurídico",
         image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
         linkedin: null,
       },
       {
-        name:  "Florencia Ibáñez",
-        role:  "Asesora Senior",
-        image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80",
+        name:  "Sofía Mendez",
+        role:  "Asesora Inmobiliaria",
+        image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+        linkedin: null,
+      },
+      {
+        name:  "Tomás Ferreyra",
+        role:  "Tasador Matriculado",
+        image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80",
         linkedin: null,
       },
     ],
@@ -177,13 +177,13 @@ const config = {
 
   // ─── CONTACTO ─────────────────────────────────────────────────
   contact: {
-    phone:     "+54 249 467-1791",
-    whatsapp:  "549249467179１",
-    email:     "info@zubiaurrepropiedades.com.ar",
-    address:   "Tandil, Buenos Aires",
+    phone:     "+54 3456 62-2675",
+    whatsapp:  "5493456622675",
+    email:     "info@giacobonipropiedades.com.ar",
+    address:   "Entre Ríos 3210, Chajarí, Entre Ríos",
     hours:     "Lun–Vie 9:00–18:00 / Sáb 10:00–14:00",
-    instagram: "https://instagram.com/zubiaurrepropiedades",
-    instagramHandle: "@zubiaurrepropiedades",
+    instagram: "https://instagram.com/giacoboninegociosinmobiliarios",
+    instagramHandle: "@giacoboninegociosinmobiliarios",
     facebook:  null,
     maps:      "https://goo.gl/maps/example",
     whatsappMessage: "Hola! Me contacto desde su sitio web. Quisiera obtener más información.",
@@ -191,54 +191,54 @@ const config = {
 
   // ─── FOOTER ───────────────────────────────────────────────────
   footer: {
-    tagline:   "Tu lugar en Tandil, con quienes conocen cada rincón.",
-    copyright: `© ${new Date().getFullYear()} Zubiaurre Propiedades. Todos los derechos reservados.`,
+    tagline:   "Negocios inmobiliarios con respaldo jurídico en Entre Ríos.",
+    copyright: `© ${new Date().getFullYear()} Giacoboni Negocios Inmobiliarios. Todos los derechos reservados.`,
   },
 
   // ─── STATS / COUNT-UP ─────────────────────────────────────────
   stats: [
-    { value: 600,  suffix: "+", label: "Propiedades vendidas",   icon: "home"  },
-    { value: 14,   suffix: "",  label: "Años en el mercado",     icon: "clock" },
-    { value: 97,   suffix: "%", label: "Clientes satisfechos",   icon: "star"  },
-    { value: 950,  suffix: "+", label: "Familias asesoradas",    icon: "users" },
+    { value: 500,  suffix: "+", label: "Propiedades vendidas",   icon: "home"  },
+    { value: 12,   suffix: "",  label: "Años en el mercado",     icon: "clock" },
+    { value: 98,   suffix: "%", label: "Clientes satisfechos",   icon: "star"  },
+    { value: 800,  suffix: "+", label: "Familias asesoradas",    icon: "users" },
   ],
 
   // ─── TESTIMONIOS ──────────────────────────────────────────────
   testimonials: [
     {
-      name: "Cecilia Romero",
-      role: "Compró en el Centro",
+      name: "Paola Ríos",
+      role: "Compró en Chajarí",
       avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=120&q=80",
       rating: 5,
-      text: "Excelente atención desde el primer momento. Entendieron lo que buscaba y en poco tiempo encontré el departamento ideal. Muy recomendables.",
+      text: "Lo que más me dio tranquilidad fue saber que el estudio jurídico era parte del mismo equipo. Todo fue claro, rápido y sin complicaciones.",
     },
     {
-      name: "Pablo Giménez",
-      role: "Vendió en las Sierras",
+      name: "Ramiro Casas",
+      role: "Vendió en Federación",
       avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&q=80",
       rating: 5,
-      text: "La tasación fue muy precisa y cerramos la venta en menos de dos meses al precio esperado. Profesionalismo total.",
+      text: "Cerramos la venta en 40 días. La gestión de la documentación fue impecable. No tuve que preocuparme por nada.",
     },
     {
-      name: "Natalia Pereyra",
-      role: "Alquiló en Tandil",
+      name: "Luciana Pose",
+      role: "Alquiló en Chajarí",
       avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&q=80",
       rating: 5,
-      text: "El trámite fue rápido y sin complicaciones. Siempre disponibles para responder mis dudas. Un equipo muy humano.",
+      text: "El proceso fue muy ágil y profesional. Se nota que conocen el mercado local a la perfección.",
     },
     {
-      name: "Gonzalo Herrera",
-      role: "Compró chalet en las Sierras",
+      name: "Hernán Villalba",
+      role: "Compró en Concordia",
       avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&q=80",
       rating: 5,
-      text: "Llevaba tiempo buscando algo en las sierras y Zubiaurre me mostró opciones que no encontré en ningún otro lado. Conocen Tandil como nadie.",
+      text: "Nunca pensé que comprar una propiedad podía ser tan simple. El respaldo jurídico incluido en el servicio es una diferencia enorme.",
     },
     {
-      name: "Marcela Vidal",
-      role: "Vendió en Movediza",
+      name: "Miriam Acosta",
+      role: "Vendió en Chajarí",
       avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&q=80",
       rating: 5,
-      text: "Recibí ofertas en la primera semana. La estrategia de difusión fue muy efectiva. Resultado inmejorable.",
+      text: "Excelente atención y resultados. Me acompañaron en cada paso y resolvieron todo sin que yo tuviera que moverme de mi casa.",
     },
   ],
 
